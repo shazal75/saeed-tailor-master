@@ -4,7 +4,7 @@ Offline Urdu RTL Android tailoring shop management app built with native Java, S
 
 ## Direct APK Download
 
-- **Latest Release (v1.0.0 — 1.9 MB):** [Download SaeedTailorMaster.apk](https://github.com/shazal75/saeed-tailor-master/releases/download/v1.0.0/SaeedTailorMaster.apk)
+- **Latest Release (v1.0.0 — 1.9 MB):** [Download SaeedTailorMaster.apk](https://raw.githubusercontent.com/shazal75/saeed-tailor-master/main/releases/SaeedTailorMaster.apk)
 
 ## Shop Information (Pre-configured)
 - **Shop Name:** Saeed Tailor Master (`سعید ٹیلر ماسٹر`)

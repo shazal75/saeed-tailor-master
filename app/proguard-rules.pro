@@ -1,0 +1,6 @@
+-keep class com.saeedtailor.master.TailorApp { *; }
+-keep class com.saeedtailor.master.ui.** { *; }
+-keep class com.saeedtailor.master.model.** { *; }
+-keep class com.saeedtailor.master.data.** { *; }
+-keep class com.saeedtailor.master.util.** { *; }
+-dontwarn org.slf4j.**

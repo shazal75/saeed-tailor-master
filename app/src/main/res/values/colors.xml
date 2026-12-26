@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0D5C4B</color>
+    <color name="primary_dark">#094336</color>
+    <color name="primary_light">#E6F4F1</color>
+    <color name="primary_mid">#147A64</color>
+    <color name="accent">#C89B3C</color>
+    <color name="accent_light">#FEF3C7</color>
+    <color name="accent_dark">#926B1C</color>
+
+    <color name="bg">#F7F5F0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_alt">#F1EFE8</color>
+    <color name="border">#E2DDD2</color>
+
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <color name="status_pending">#D97706</color>
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_stitching">#2563EB</color>
+    <color name="status_stitching_bg">#DBEAFE</color>
+    <color name="status_ready">#059669</color>
+    <color name="status_ready_bg">#D1FAE5</color>
+    <color name="status_delivered">#0F766E</color>
+    <color name="status_delivered_bg">#CCFBF1</color>
+
+    <color name="paid">#059669</color>
+    <color name="paid_bg">#D1FAE5</color>
+    <color name="unpaid">#DC2626</color>
+    <color name="unpaid_bg">#FEE2E2</color>
+
+    <color name="whatsapp">#16A34A</color>
+    <color name="sms">#0284C7</color>
+    <color name="danger">#DC2626</color>
+    <color name="danger_bg">#FEE2E2</color>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saeed Tailor Master</string>
+    <string name="app_name_ur">سعید ٹیلر ماسٹر</string>
+    <string name="default_location">New Abadi Rasool Pur</string>
+    <string name="default_location_ur">نیو آبادی رسول پور</string>
+    <string name="default_phone_1">0345-4801441</string>
+    <string name="default_phone_2">0316-3957826</string>
+</resources>
